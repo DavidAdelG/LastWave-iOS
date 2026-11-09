@@ -26,6 +26,14 @@
       ],
       "versions": [
         {
+          "version": "1.0.19",
+          "date": "2026-11-09T06:54:43Z",
+          "localizedDescription": "Autoplay no longer stalls into a repeat-all loop at the end of a playlist: it now gets the first chance to bring in similar songs, with repeat all only as its fallback. Fixed a Queue screen bug on the newest look (Liquid Glass+) where removing a song could leave the list stuck and a later removal could silently take out the wrong song, or even crash the app; removing and reordering songs in the queue is reliable there again.\n\nBuild 26 · source f08b8f6 · requires iOS 18.0 · SHA-256 in `LastWave.ipa.sha256`",
+          "downloadURL": "https://github.com/DavidAdelG/LastWave-iOS/releases/download/v1.0.19/LastWave.ipa",
+          "size": 3891596,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.18",
           "date": "2026-10-17T11:24:40Z",
           "localizedDescription": "Fixed the artist page: a hard dark band was covering the top of the artist's photo, caused by a new iOS 26+ system effect stacking on top of the page's own gradient. The header now shows the full photo cleanly behind the status bar and nav bar.\n\nBuild 25 · source c6f8a49 · requires iOS 18.0 · SHA-256 in `LastWave.ipa.sha256`",
@@ -185,6 +193,15 @@
     }
   ],
   "news": [
+    {
+      "title": "Last Wave 1.0.19 is out",
+      "identifier": "release-1.0.19",
+      "caption": "Update from the Updates tab or install from the source.",
+      "date": "2026-11-09T06:54:43Z",
+      "tintColor": "#FF5C8A",
+      "appID": "com.davidadelg.lastwave",
+      "notify": true
+    },
     {
       "title": "Last Wave 1.0.18 is out",
       "identifier": "release-1.0.18",
