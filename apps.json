@@ -26,6 +26,14 @@
       ],
       "versions": [
         {
+          "version": "1.0.20",
+          "date": "2026-11-09T07:58:55Z",
+          "localizedDescription": "Fixed YouTube Music's \"Shows\" (video podcasts): a show's page used to load empty because of how its ID and episode list differ from a normal playlist. Shows now load with their full episode list, play normally, and can be downloaded and queued like any other song.\n\nBuild 27 · source 434a29e · requires iOS 18.0 · SHA-256 in `LastWave.ipa.sha256`",
+          "downloadURL": "https://github.com/DavidAdelG/LastWave-iOS/releases/download/v1.0.20/LastWave.ipa",
+          "size": 3896924,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.19",
           "date": "2026-11-09T06:54:43Z",
           "localizedDescription": "Autoplay no longer stalls into a repeat-all loop at the end of a playlist: it now gets the first chance to bring in similar songs, with repeat all only as its fallback. Fixed a Queue screen bug on the newest look (Liquid Glass+) where removing a song could leave the list stuck and a later removal could silently take out the wrong song, or even crash the app; removing and reordering songs in the queue is reliable there again.\n\nBuild 26 · source f08b8f6 · requires iOS 18.0 · SHA-256 in `LastWave.ipa.sha256`",
@@ -194,6 +202,15 @@
   ],
   "news": [
     {
+      "title": "Last Wave 1.0.20 is out",
+      "identifier": "release-1.0.20",
+      "caption": "Update from the Updates tab or install from the source.",
+      "date": "2026-11-09T07:58:55Z",
+      "tintColor": "#FF5C8A",
+      "appID": "com.davidadelg.lastwave",
+      "notify": true
+    },
+    {
       "title": "Last Wave 1.0.19 is out",
       "identifier": "release-1.0.19",
       "caption": "Update from the Updates tab or install from the source.",
@@ -360,15 +377,6 @@
       "identifier": "release-1.0.1",
       "caption": "Update from the Updates tab or install from the source.",
       "date": "2026-10-06T18:48:25Z",
-      "tintColor": "#FF5C8A",
-      "appID": "com.davidadelg.lastwave",
-      "notify": true
-    },
-    {
-      "title": "Last Wave 1.0 is out",
-      "identifier": "release-1.0",
-      "caption": "Update from the Updates tab or install from the source.",
-      "date": "2026-10-06T18:46:31Z",
       "tintColor": "#FF5C8A",
       "appID": "com.davidadelg.lastwave",
       "notify": true
